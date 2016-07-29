@@ -8,4 +8,6 @@ If your GitPitch slideshow presentation has a dependency on large binary assets 
 
 You might also want to consider using dedicated CDN services for your images and videos such as [Amazon CloudFront](https://aws.amazon.com/cloudfront/) or [Cloudinary](http://cloudinary.com/) that offer generous free plans at the time of writing. 
 
-Regardless of where you host your assets we recommend using `size optimized` assets for use on the Web, such as compressed, lossless image formats etc.
+Regardless of where you host your assets we recommend using `size optimized` assets for use on the Web, such as compressed, lossless image formats etc. To help you do just that we have released a simple command line tool on GitHub called the `asset-optimizer` which you can use to quickly optimize all of your slideshow presentation assets.
+
+The `asset-optimizer` tool is documented and available [here](https://github.com/gitpitch/asset-optimizer).
