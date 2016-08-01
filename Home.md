@@ -12,6 +12,8 @@ GitPitch is a service that turns **PITCHME.md** markdown into online, interactiv
 
 Each slideshow presentation is made instantly available online just as soon as you *git-commit* and *push* **PITCHME.md** on any branch within a public GitHub repo.
 
+####Slideshow @
+
 [[images/gp-url.jpg]]
 
 <a name="purpose" />
