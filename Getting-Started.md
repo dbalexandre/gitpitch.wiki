@@ -17,3 +17,5 @@ Here are some sample GitPitch from the GitHub open source community:
 - [SAMBA Apache Spark Package Markdown ](https://github.com/onetapbeyond/lambda-spark-executor/blob/master/PITCHME.md)
 
 We recommend you view the slideshows and then view the corresponding **PITCHME.md** markdown to see just how simple it is to create compelling presentations for your GitHub projects.
+
+> Remember, use [slide delimiters](Slide-Delimiters) in your **PITCHME.md** markdown to separate your presentation content into distinct slides.
