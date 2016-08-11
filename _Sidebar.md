@@ -55,7 +55,7 @@
 
 ---
 
-####Slideshow Extras
+####GitPitch Social
 
 * [Slideshow GitHub Badge](https://github.com/gitpitch/gitpitch/wiki/Slideshow-GitHub-Badge)
 * [Slideshow Embedding](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Embedding)
