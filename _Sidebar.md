@@ -57,11 +57,11 @@
 
 ####Slideshow Extras
 
-* [Slideshow Printing](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Printing)
 * [Slideshow GitHub Badge](https://github.com/gitpitch/gitpitch/wiki/Slideshow-GitHub-Badge)
 * [Slideshow Embedding](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Embedding)
 * [Slideshow Sharing](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Sharing)
-
+* [Slideshow Printing](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Printing)
+* [Slideshow Offline](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Offline)
 
 ---
 
