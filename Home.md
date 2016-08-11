@@ -17,7 +17,7 @@ Then GitPitch is for you. Simply capture your ideas in Markdown and let GitPitch
 
 ## How does GitPitch work?
 
-![TERMINAL](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-terminal-git-commit.png)
+[[images/gp-terminal.png]]
 
 No more Keynote. No more PowerPoint. Just Markdown. Then git-commit on any branch within a public GitHub repo.
 
