@@ -1,71 +1,55 @@
-[[images/gp-banner.jpg]]
+## What is GitPitch?
 
-1. [What Is GitPitch?](#what)
-1. [What Is GitPitch For?](#purpose)
-1. [What Problem Does GitPitch Solve?](#problem)
-1. [How To Get Started With GitPitch](Getting-Started)
+GitPitch is a service that turns **[PITCHME.md](https://gitpitch.com/#gitpitch-pitchme-markdown)** markdown into online, interactive slideshows. You can use it to promote, pitch or present anything, including your own GitHub projects.
 
-<a name="what" />
-## What Is GitPitch?
-
-GitPitch is a service that turns **PITCHME.md** markdown into online, interactive slideshows. You can use it to promote, pitch or present your GitHub projects. 
-
-Each slideshow presentation is made instantly available online just as soon as you *git-commit* and *push* **PITCHME.md** on any branch within a public GitHub repo.
-
-####Slideshow @
+Each slideshow presentation is made instantly available online just as soon as you git-commit and push **PITCHME.md** on any branch within a public GitHub repo.
 
 [[images/gp-url.jpg]]
 
-<a name="purpose" />
-## What Is GitPitch For?
+### Is GitPitch for you?
 
-GitPitch makes it simple for GitHub developers to promote, pitch or present their GitHub projects. No more Keynote. No more PowerPoint. Just Markdown. Then Git-Commit.
+If you ever find yourself needing to present a project, design, library, integration, framework, or solution:
 
-[[images/gp-terminal.png]]
+- To colleagues, clients or customers
+- Or at meetups or conferences
 
-<a name="problem" />
-## What Problem Does GitPitch Solve?
+Then GitPitch is for you. Simply capture your ideas in Markdown and let GitPitch automatically turn those ideas into compelling, responsive, online slideshow presentations.
 
-As a GitHub developer you already create **README** to summarize project, build, licensing details, etc. And **Wiki** to detail project specifics like APIs, configurations and FAQs.
+## How does GitPitch work?
 
-But what happens when you need to do any of the following:
+![TERMINAL](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-terminal-git-commit.png)
 
-- Present your project ideas to colleagues?
-- Present your project ideas to clients or customers?
-- Present your project ideas to management?
-- Present your project ideas at meetups or conferences?
-- Share your project ideas with your audience following a presentation?
- 
-When you need to make these kinds of presentations you can't turn to **README** or **Wiki** so it often means turning to external tools. Tools like Keynote and PowerPoint among others.
+No more Keynote. No more PowerPoint. Just Markdown. Then git-commit on any branch within a public GitHub repo.
 
-####Develop Naturally
+## GitPitch slideshow presentations are compelling
 
-With GitPitch there is no need to switch tools. GitPitch offers developers a `GitHub-native` solution to promote, pitch or present GitHub projects. And by `GitHub-native` solution we mean the following:
+![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-theme-style.png)
 
-- Each GitPitch is developed entirely using GitHub Flavored Markdown
-- Each GitPitch is developed within your favorite editor, no additional tools needed
-- Each GitPitch supports *GitFlow* and indeed any git feature branch workflow
-- Each GitPitch is maintained under Git version control within your GitHub repo
+Each slideshow presentation is beautifully rendered, fully responsive, and highly interactive with a rich set of features including:
 
-####Customize Quickly
+- [Markdown](https://github.com/gitpitch/gitpitch/wiki/Slide-Markdown) slides
+- [Code](https://github.com/gitpitch/gitpitch/wiki/Code-Slides) and [GIST](https://github.com/gitpitch/gitpitch/wiki/GIST-Slides) slides
+- [Image](https://github.com/gitpitch/gitpitch/wiki/Image-Slides) and [Video](https://github.com/gitpitch/gitpitch/wiki/Video-Slides) slides
+- [Math Notation](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Slides) slides
+- [Fragment](https://github.com/gitpitch/gitpitch/wiki/Fragment-Slides) slides
 
-Because each GitPitch is maintained under Git version control and supports Git feature branch workflows it is trivial to tailor custom versions of a GitPitch for specific audiences:
+## GitPitch slideshow presentations are customizable
 
-- Can you create a version of this GitPitch for Scala not Java devs?
-- Can you create a version of this GitPitch more suitable for management?
-- Can you create a version of this GitPitch with more code examples?
-- Can you create a version of this GitPitch with a focus on devops?
+![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-bg-style.png)
 
-The simple answer to each of these questions is yes! Just branch, tweak **PITCHME.md** and commit.
+Choose between six distinct visual themes and further [customize the look and feel](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Settings) of your slideshow presentations using background images and your own logo.
 
-####Share Easily
+## GitPitch slideshow presentations are social
 
-As each GitPitch lives within a GitHub repo you can also easily answer the following types of questions from your audience:
+GitPitch slideshow presentations are designed for sharing. You can:
 
-- Can you send me your slides after the presentation?
-- Can you send me a link to your slides after the presentation?
+- View any GitPitch presentation at its public URL
+- [Promote](https://github.com/gitpitch/gitpitch/wiki/Slideshow-GitHub-Badge) any GitPitch presentation using a GitHub badge
+- [Embed](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Embedding) any GitPitch presentation within a blog or website
+- [Share](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Sharing) any GitPitch presentation on Twitter, LinkedIn, etc
+- [Print](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Printing) any GitPitch presentation as PDF document
+- [Download and present](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Offline) any GitPitch presentation offline
 
-Now there is no more forgetting to make good on your promises to ad-hoc lists of attendees. The answer is simple and always the same, this presentation is part of the GitHub repo. Enjoy :)
+## GitPitch slideshow presentations just work
 
-Note, a *GitHub badge* [[https://gitpitch.com/assets/badge.svg]] is also available for each of your GitPitches which can be added to the **README** for your project. See the [Slideshow GitHub Badge](Slideshow-GitHub-Badge) page for further details. 
-
+GitPitch requires no sign-up. And no configuration. Just add **PITCHME.md** ;)
