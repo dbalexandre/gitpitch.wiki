@@ -6,7 +6,7 @@ Each slideshow presentation is made instantly available online just as soon as y
 
 [[images/gp-url.jpg]]
 
-### Is GitPitch for you?
+## Is GitPitch for you?
 
 If you ever find yourself needing to present a project, design, library, integration, framework, or solution:
 
