@@ -2,7 +2,7 @@
 
 Click the `Offline` icon found below the slideshow presentation to have the presentation turned into a self-contained zip archive file, **PITCHME.zip**, which will download directly from your browser.
 
-Once downloaded, expand the zip archive file. 
+Once downloaded, expand the zip archive file. You should see the following files in the top-level directory within the expanded zip archive:
 
 [[images/gp-zip-archive.png]]
 
