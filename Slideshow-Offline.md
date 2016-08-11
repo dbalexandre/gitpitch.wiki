@@ -18,7 +18,7 @@ You can then open your GitPitch slideshow presentation in your browser as follow
 http://localhost:8000
 ```
 
-You can use any local HTTP server you like to serve your slideshow presentation. If you are unsure what HTTP server to use then the following [GitHub GIST](https://gist.github.com/willurd/5720255) provides an extensive selection of simple-to-use HTTP servers.
+You can use any local HTTP server you like to serve your slideshow presentation. If you are unsure what HTTP server to use then this really useful [Web Servers GitHub GIST](https://gist.github.com/willurd/5720255) provides an extensive selection of simple-to-use HTTP servers.
 
 Note: As [GIST Slides](GIST-Slides) and [Video Slides](Video-Slides) are dependent on Internet access, both are automatically disabled in `offline` slideshow presentations.
 
