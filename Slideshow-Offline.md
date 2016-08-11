@@ -6,6 +6,18 @@ Once downloaded, expand the zip archive file. You should see the following files
 
 [[images/gp-zip-archive.png]]
 
-The `index.html` file found at the top level directory within the expanded zip archive can be used to launch the slideshow presentation. 
+To launch the slideshow presentation you will need to open the `index.html` file under a local web server. For example, if you have `Python 2` installed on your local system you can move into the top-level directory within the expanded zip archive and launch a simple HTTP server as follows:
 
-Depending on the size and complexity of your slideshow presentation generating an offline zip archive can take anywhere between 10 seconds and one minute, so it may require a little patience. Also see the note in the [GitPitch Caching](GitPitch-Caching#offline) page regarding offline caching.
+```
+python -m SimpleHTTPServer
+```
+
+You can then open your GitPitch slideshow presentation in your browser as follows:
+
+```
+http://localhost:8000
+```
+
+You can use any local HTTP server your prefer to serve your slideshow presentation. If you are unsure what HTTP server to use then the following [GitHub GIST](https://gist.github.com/willurd/5720255) provides an extensive selection of simple-to-use HTTP servers.
+
+>> Depending on the size and complexity of your slideshow presentation generating an offline zip archive can take anywhere between 10 seconds and one minute, so it may require a little patience. Also see the note in the [GitPitch Caching](GitPitch-Caching#offline) page regarding offline caching.
