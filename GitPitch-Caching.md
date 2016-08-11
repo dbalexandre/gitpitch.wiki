@@ -15,4 +15,9 @@ This caching policy encourages and supports prototyping and development in `feat
 <a name="pdf" />
 ####PDF Caching
 
-GitPitch supports the printing of GitPitch slideshow presentations as PDF documents. See the [Slideshow Printing](Slideshow-Printing) page for further details. As generating PDF is an expensive operation on the GitPitch server each PDF is cached for up to 20 minutes.
+GitPitch supports the printing of GitPitch slideshow presentations as PDF documents. See the [Slideshow Printing](Slideshow-Printing) page for further details. As generating PDF is an expensive operation on the GitPitch server each PDF is cached on the server for up to 20 minutes.
+
+<a name="offline" />
+####Offline Caching
+
+GitPitch supports the downloading of GitPitch slideshow presentations as zip archive files. See the [Slideshow Offline](Slideshow-Offline) page for further details. As generating offline zip archive files is an expensive operation on the GitPitch server each zip file is cached on the server for up to 20 minutes.
