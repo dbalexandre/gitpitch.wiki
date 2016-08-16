@@ -8,9 +8,9 @@ By default, GitPitch slideshows are rendered using the `white` theme. However, y
 
 [[images/theme-switcher.jpg]]
 
-Using the `Theme Setting` you can specify the use of a default theme for your slideshow using the `theme` property in the corresponding **PITCHME.yaml**.
+Using the `Theme Setting` you can specify the use of a fixed theme for your slideshow using the `theme` property in the corresponding **PITCHME.yaml**.
 
-For example, to assign the `moon` theme as the default `Theme Setting` for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
+For example, to assign the `moon` theme as the fixed `Theme Setting` for your slideshow presentation, just add the following entry to your **PITCHME.yaml** file:
 
 ```
 theme : moon
