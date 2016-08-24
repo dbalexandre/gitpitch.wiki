@@ -34,7 +34,7 @@ If this is the first time you have built the GitPitch server this could take a f
 http://localhost:9000/gitpitch/kitchen-sink
 ```
 
-You can open any the GitPitch slideshow presentation for any GitHub project using the following URL:
+You can open any the GitPitch slideshow presentation for any GitHub project through your local server using the following URL pattern in your browser:
 
 ```
 http://localhost:9000/user/repo/branch
