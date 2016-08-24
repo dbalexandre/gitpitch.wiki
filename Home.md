@@ -39,7 +39,7 @@ See the [Kitchen Sink Slideshow Presentation](https://gitpitch.com/gitpitch/kitc
 
 ## GitPitch slideshow presentations are customizable
 
-Choose between six distinct visual themes:
+Choose between six distinct [visual themes](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting):
 
 ![SLIDESHOW](http://res.cloudinary.com/gitpitch/image/upload/github-integration/gp-slideshow-night-style.png)
 
