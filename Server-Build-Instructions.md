@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-The GitPitch server is a [Play Framework 2.5.x](https://playframework.com/) Web application.
+The GitPitch server is a [Play Framework 2.5.x](https://playframework.com/) Web application open-sourced under an MIT License.
 
 ### Prerequisites
 
