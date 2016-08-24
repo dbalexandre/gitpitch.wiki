@@ -70,3 +70,4 @@
 * [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
 * [Privacy Policy](https://github.com/gitpitch/gitpitch/wiki/Privacy-Policy)
+* [Build Instructions](https://github.com/gitpitch/gitpitch/wiki/Build-Instructions)
