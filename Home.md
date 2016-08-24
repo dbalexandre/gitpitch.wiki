@@ -35,7 +35,7 @@ Each slideshow presentation is beautifully rendered, fully responsive, and highl
 - [Math Notation](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Slides) slides
 - [Fragment](https://github.com/gitpitch/gitpitch/wiki/Fragment-Slides) slides
 
-See the <a href="https://gitpitch.com/gitpitch/kitchen-sink" target="_blank">Kitchen Sink Slideshow Presentation</a> for a live demonstration of GitPitch slideshow features.
+See the [Kitchen Sink Slideshow Presentation](https://gitpitch.com/gitpitch/kitchen-sink) for a live demonstration of GitPitch slideshow features.
 
 ## GitPitch slideshow presentations are customizable
 
