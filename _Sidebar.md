@@ -31,6 +31,7 @@
 * [Slideshow Settings](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Settings)
 * [Theme Setting](https://github.com/gitpitch/gitpitch/wiki/Theme-Setting)
 * [Background Setting](https://github.com/gitpitch/gitpitch/wiki/Background-Setting)
+* [Vertical Center Setting](https://github.com/gitpitch/wiki/Vertical-Center-Setting)
 * [Logo Setting](https://github.com/gitpitch/gitpitch/wiki/Logo-Setting)
 * [Highlight Setting](https://github.com/gitpitch/gitpitch/wiki/Highlight-Setting)
 * [Math Notation Setting](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Setting)
