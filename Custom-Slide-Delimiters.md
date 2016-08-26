@@ -13,4 +13,20 @@ horz-delim : HHH
 vert-delim : VVV
 ```
 
+If these properties are set in your **PITCHME.yaml** file these custom delimiters are used by the GitPitch server to parse and render your slideshow presentation.
+
+In addition to these two properties there are two additional properties called `horz-delim-regexp` and `vert-delim-regexp` respectively. These properties are optional. The should be used wherever your chosen custom delimiters use `special characters` in the context of regular expressions.
+
+For example, to set set your `horizontal` and `vertical` delimiters to `---` and `+++` respectively add the following properties to your **PITCHME.yaml** file:
+
+```
+horz-delim : ---
+vert-delim : +++
+vert-delim-regexp : \+\+\+
+```
+
+In this example, the custom horizontal delimiter is using the `-` character which is not considered a special character in the context of regular expressions so there is no need to use the `horz-delim-regexp` property. However, the custom vertical delimiter is using the `+` character which is a special character in the context of regular expressions, so we must also use the `vert-delim-regexp` property. 
+ 
+
+
 
