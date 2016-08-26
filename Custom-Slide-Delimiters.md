@@ -13,7 +13,7 @@ horz-delim : HHH
 vert-delim : VVV
 ```
 
-If these properties are set in your **PITCHME.yaml** file these custom delimiters are used by the GitPitch server to parse and render your slideshow presentation.
+If these properties are set in your **PITCHME.yaml** file then these custom delimiters are used by the GitPitch server to parse and render your slideshow presentation.
 
 In addition to these two properties there are two additional properties called `horz-delim-regexp` and `vert-delim-regexp` respectively. These properties are optional. The should be used wherever your chosen custom delimiters use `special characters` in the context of regular expressions.
 
