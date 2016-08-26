@@ -4,4 +4,13 @@ When creating the content for your slideshow presentation within a **PITCHME.md*
 
 Sometimes you might want to use custom slide delimiters, for example, to use slide delimiters that match the delimiters used by your preferred Markdown editing tool.
 
+The **PITCHME.yaml** configuration file supports a number of properties to let you set custom delimiters for `horizontal` and `vertical` slides. These properties are called `horz-delim` and `vert-delim` respectively.
+
+For example, to set your `horizontal` and `vertical` delimiters to `HHH` and `VVV` respectively add the following properties to your **PITCHME.yaml** file:
+
+```
+horz-delim : HHH
+vert-delim : VVV
+```
+
 
