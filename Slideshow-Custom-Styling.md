@@ -16,7 +16,7 @@ For example, assume `assets/custom.css` is added to your GitHub repo. Register i
 theme-override : assets/custom.css
 ```
 
-The `theme-override` property also supports absolute URLs so your custom CSS stylesheet can live external to your GitHub repo which can be useful if you intend applying your custom style changes to more than one GitPitch presentation.
+The `theme-override` property also supports absolute URLs so your custom CSS stylesheet can live external to your GitHub repo. This can be useful if you intend applying your custom style changes to more than one GitPitch presentation.
  
 ### Example 1: Remove Image Borders
 
