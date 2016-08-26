@@ -11,6 +11,7 @@
 
 * [Slide Markdown](https://github.com/gitpitch/gitpitch/wiki/Slide-Markdown)
 * [Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Slide-Delimiters)
+* [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
 
 ---
 
