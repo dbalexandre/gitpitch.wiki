@@ -11,7 +11,6 @@
 
 * [Slide Markdown](https://github.com/gitpitch/gitpitch/wiki/Slide-Markdown)
 * [Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Slide-Delimiters)
-* [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
 
 ---
 
@@ -70,6 +69,7 @@
 
 ####Appendix
 
+* [Custom Slide Delimiters](https://github.com/gitpitch/gitpitch/wiki/Custom-Slide-Delimiters)
 * [Asset Management](https://github.com/gitpitch/gitpitch/wiki/Asset-Management)
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
 * [Privacy Policy](https://github.com/gitpitch/gitpitch/wiki/Privacy-Policy)
