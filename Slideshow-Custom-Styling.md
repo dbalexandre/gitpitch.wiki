@@ -17,8 +17,19 @@ theme-override : assets/custom.css
 ```
 
 The `theme-override` property also supports absolute URLs so your custom CSS stylesheet can live external to your GitHub repo which can be useful if you intend applying your custom style changes to more than one GitPitch presentation.
+ 
+### Example 1: Remove Image Borders
 
-### Example 1: Left-Align Slide Content
+By default, [slide inline images](https://github.com/gitpitch/gitpitch/wiki/Image-Slides#inline) are rendered with a border and box-shadow. Use the following custom CSS stylesheet to override the default behavior in order to remove image borders for your slideshow:
+
+```
+.reveal section img {
+  border: 0;
+  box-shadow: none;
+}
+```
+
+### Example 2: Left-Align Slide Content
 
 By default, slide content is center-aligned both horizontally and vertically. Use the following custom CSS stylesheet to override the default behavior in order to horizontally left-align content for your slideshows:
 
@@ -33,15 +44,3 @@ By default, slide content is center-aligned both horizontally and vertically. Us
 ```
 
 Note, if you also want your slide content to be vertically top-aligned rather than vertically center-aligned you can use this CSS in conjunction with the [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting). The combined effect should give you slide content that flows from the top-left corner of each slide.
- 
-
-### Example 2: Remove Image Borders
-
-By default, [slide inline images](https://github.com/gitpitch/gitpitch/wiki/Image-Slides#inline) are rendered with a border and box-shadow. Use the following custom CSS stylesheet to override the default behavior in order to remove image borders for your slideshow:
-
-```
-.reveal section img {
-  border: 0;
-  box-shadow: none;
-}
-```
