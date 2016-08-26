@@ -20,7 +20,7 @@ The `theme-override` property also support absolute URLs so your custom CSS styl
 
 ### Example 1: Left-Align Slide Content
 
-By default, slide content is center aligned. Use the following custom CSS stylesheet to override the default behavior in order to left-align content in your slideshows:
+By default, slide content is horizontally center aligned. Use the following custom CSS stylesheet to override the default behavior in order to left-align content in your slideshows:
 
 ```
 .reveal .slides {
