@@ -6,7 +6,7 @@ Each of the themes supported by GitPitch are based on a subset of themes provide
 
 To customize the theme for your slideshow presentation do the following:
 
-1. Create a custom CSS stylesheet that overrides any properties in the default stylesheet.
+1. Create a custom CSS stylesheet that overrides any properties in the default stylesheet
 1. Add that custom CSS stylesheet to your GitHub repo
 3. Register your custom CSS stylesheet in your **PITCHME.yaml**
 
