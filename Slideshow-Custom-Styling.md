@@ -32,7 +32,7 @@ By default, slide content is horizontally and vertically center-aligned. Use the
 }
 ```
 
-Note, if you also want your slide content to be vertically top-aligned rather than vertically center-aligned you can use this CSS in conjunction with the [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting). The effect should give you slide content that flows from the top-left corner of each slide.
+Note, if you also want your slide content to be vertically top-aligned rather than vertically center-aligned you can use this CSS in conjunction with the [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting). The combined effect should give you slide content that flows from the top-left corner of each slide.
  
 
 ### Example 2: Remove Image Border
