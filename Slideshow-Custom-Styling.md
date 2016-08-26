@@ -6,17 +6,42 @@ Each of the themes supported by GitPitch are based on a subset of themes provide
 
 To customize the theme for your slideshow presentation do the following:
 
-1. Create a custom CSS style sheet that overrides any properties in the default stylesheet.
-1. Add that custom CSS style sheet to your GitHub repo
-3. Register your custom CSS style sheet in **PITCHME.yaml**
+1. Create a custom CSS stylesheet that overrides any properties in the default stylesheet.
+1. Add that custom CSS stylesheet to your GitHub repo
+3. Register your custom CSS stylesheet in your **PITCHME.yaml**
 
-For example, assume `assets/custom.css` is added to your GitHub repo. Register it in **PITCHME.yaml** as follows:
+For example, assume `assets/custom.css` is added to your GitHub repo. Register it in your **PITCHME.yaml** as follows:
 
 ```
 theme-override : assets/custom.css
 ```
 
 The `theme-override` property also support absolute URLs so your custom CSS stylesheet can live external to your GitHub repo which can be useful if you intend applying your custom style changes to more than one GitPitch presentation.
+
+### Example 1: Left-Align Slide Content
+
+By default, slide content is center aligned. Use the following custom CSS stylesheet to override the default behavior in order to left-align content in your slideshows:
+
+```
+.reveal .slides {
+    text-align: left;
+}
+.reveal .slides section>* {
+    margin-left: 0;
+    margin-right: 0;
+}
+```
+
+### Example 2: Remove Image Border
+
+By default, images are surrounded by a border with box-shadow. Use the following custom CSS stylesheet to override the default behavior in order to remove image borders in your slideshow:
+
+```
+.reveal section img {
+  border: 0;
+  box-shadow: none;
+}
+```
 
 
 
