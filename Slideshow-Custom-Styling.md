@@ -36,7 +36,7 @@ Note, if you also want your slide content to be vertically top-aligned rather th
  
 
 ### Example 2: Remove Image Border
-ent
+
 By default, images are surrounded by a border with box-shadow. Use the following custom CSS stylesheet to override the default behavior in order to remove image borders in your slideshow:
 
 ```
