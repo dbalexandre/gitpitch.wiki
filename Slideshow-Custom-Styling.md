@@ -32,6 +32,8 @@ By default, slide content is center aligned. Use the following custom CSS styles
 }
 ```
 
+Note, you can use this CSS in conjunction with the [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting) to ensure content begins in the top-left corner of each slide. 
+
 ### Example 2: Remove Image Border
 
 By default, images are surrounded by a border with box-shadow. Use the following custom CSS stylesheet to override the default behavior in order to remove image borders in your slideshow:
@@ -42,7 +44,3 @@ By default, images are surrounded by a border with box-shadow. Use the following
   box-shadow: none;
 }
 ```
-
-
-
-
