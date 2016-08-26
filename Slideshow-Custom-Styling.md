@@ -20,7 +20,7 @@ The `theme-override` property also supports absolute URLs so your custom CSS sty
 
 ### Example 1: Left-Align Slide Content
 
-By default, slide content is horizontally and vertically center-aligned. Use the following custom CSS stylesheet to override the default behavior in order to horizontally left-align content in your slideshows:
+By default, slide content is horizontally and vertically center-aligned. Use the following custom CSS stylesheet to override the default behavior in order to horizontally left-align content for your slideshows:
 
 ```
 .reveal .slides {
@@ -37,7 +37,7 @@ Note, if you also want your slide content to be vertically top-aligned rather th
 
 ### Example 2: Remove Image Border
 
-By default, images are surrounded by a border with box-shadow. Use the following custom CSS stylesheet to override the default behavior in order to remove image borders in your slideshow:
+By default, images are surrounded by a border with box-shadow. Use the following custom CSS stylesheet to override the default behavior in order to remove image borders for your slideshow:
 
 ```
 .reveal section img {
