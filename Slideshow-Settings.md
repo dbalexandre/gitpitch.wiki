@@ -10,6 +10,7 @@ GitPitch also offers a number of configuration options that can be set using a *
 - [Slideshow Code Highlight Setting](Highlight-Setting)
 - [Slideshow Math Notation Setting](Math-Notation-Setting)
 - [Slideshow Vertical Center Setting](Vertical-Center-Setting)
+- [Slideshow Custom Styling](Slideshow-Custom-Styling)
 
 These settings can also be used to control the overall behavior of the presentation:
 
