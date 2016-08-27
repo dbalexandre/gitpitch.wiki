@@ -43,4 +43,4 @@ By default, slide content is center-aligned both horizontally and vertically. Us
 }
 ```
 
-Note, if you also want your slide content to be vertically top-aligned rather than vertically center-aligned you can use this CSS in conjunction with the [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting). The combined effect should give you slide content that flows from the top-left corner of each slide.
+Note, if you also want your slide content to be top-aligned rather than vertically center-aligned you can use this CSS in conjunction with the [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting). The combined effect should give you slide content that flows from the top-left corner of each slide.
