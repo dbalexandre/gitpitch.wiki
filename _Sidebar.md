@@ -35,7 +35,7 @@
 * [Highlight Setting](https://github.com/gitpitch/gitpitch/wiki/Highlight-Setting)
 * [Math Notation Setting](https://github.com/gitpitch/gitpitch/wiki/Math-Notation-Setting)
 * [Vertical Center Setting](https://github.com/gitpitch/gitpitch/wiki/Vertical-Center-Setting)
-* [Slideshow Custom Styling](https://github.com/gitpitch/gitpitch/wiki/Slideshow-Custom-Styling)
+* [Slideshow Custom CSS Styling](https://github.com/gitpitch/gitpitch/wiki/Slideshow-CSS-Custom-Styling)
 
 ---
 
