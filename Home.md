@@ -10,7 +10,7 @@ Each slideshow presentation is made instantly available online just as soon as y
 
 ## Is GitPitch for you?
 
-If you ever find yourself needing to present a project, design, library, integration, framework, or solution:
+If you ever find yourself needing to present a concept, design, library, integration, framework, or solution:
 
 - To colleagues, clients or customers
 - Or at meetups or conferences
