@@ -7,16 +7,16 @@ Each of the six themes supported by GitPitch are based on a subset of themes pro
 To customize the theme for your slideshow presentation do the following:
 
 1. Create a custom CSS stylesheet that overrides any properties in the theme stylesheet
-1. Add that custom CSS stylesheet to your GitHub repo
+1. Add that custom CSS stylesheet to your Git repo
 3. Register your custom CSS stylesheet in your **PITCHME.yaml**
 
-For example, assume `assets/css/PITCHME.css` is added to your GitHub repo. Register it in your **PITCHME.yaml** as follows:
+For example, assume `assets/css/PITCHME.css` is added to your Git repo. Register it in your **PITCHME.yaml** as follows:
 
 ```
 theme-override : assets/css/PITCHME.css
 ```
 
-The `theme-override` property also supports absolute URLs so your custom CSS stylesheet can live external to your GitHub repo. This can be useful if you intend applying your custom style changes to more than one GitPitch presentation.
+The `theme-override` property also supports absolute URLs so your custom CSS stylesheet can live external to your Git repo. This can be useful if you intend applying your custom style changes to more than one GitPitch presentation.
  
 ### Example 1: Remove Image Borders
 
