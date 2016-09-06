@@ -10,7 +10,7 @@ logo : assets/logo.png
 
 Both relative and absolute paths to the image file can be specified for this property.
 
-As soon as the **PITCHME.yaml** is pushed to your GitHub repo your slideshow will display `logo.png` in the top-left corner of every slide.
+As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will display `logo.png` in the top-left corner of every slide.
 
 This feature provides an opportunity to brand your slideshow presentation for a given audience:
 
