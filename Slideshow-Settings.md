@@ -2,7 +2,7 @@
 
 GitPitch slideshow presentations are powered by **PITCHME.md** markdown files. Within these markdown files the content for each slide in the presentation is defined using GitHub Flavored Markdown.
 
-GitPitch also offers a number of configuration options that can be set using a **PITCHME.yaml** file. If this file is added alongside the **PITCHME.md** file in a GitHub repo it can be used to control the overall look and feel of the presentation:
+GitPitch also offers a number of configuration options that can be set using a **PITCHME.yaml** file. If this file is added alongside the **PITCHME.md** file in a Git repo it can be used to control the overall look and feel of the presentation:
 
 - [Slideshow Theme Setting](Theme-Setting)
 - [Slideshow Background Setting](Background-Setting)
