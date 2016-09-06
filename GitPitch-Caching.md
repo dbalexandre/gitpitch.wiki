@@ -10,7 +10,7 @@ In order to provide responsive service GitPitch utilizes two distinct levels of 
 
 If your slideshow presentation does not appear to be reflecting your latest changes it is most likely a consequence of this GitPitch caching policy.
 
-This caching policy encourages and supports prototyping and development in `feature` branches within your GitHub repo. It also acknowledges the `master` branch within any GitHub repo is typically the `stable` branch, where changes are made much less frequently.
+This caching policy encourages and supports prototyping and development in `feature` branches within your Git repo. It also acknowledges the `master` branch within any Git repo is typically the `stable` branch, where changes are made much less frequently.
 
 <a name="pdf" />
 ####PDF Caching
