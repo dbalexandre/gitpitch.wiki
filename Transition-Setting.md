@@ -14,4 +14,4 @@ For example, to assign the `fade` transition effect as the `Transition Setting` 
 transition : fade
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your GitHub repo your slideshow will begin using the `fade` transition effect.
+As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will begin using the `fade` transition effect.
