@@ -10,4 +10,4 @@ Select a configuration appropriate to your needs and then use the `Math Notation
 mathjax : TeX-MML-AM_HTMLorMML-full
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your GitHub repo your slideshow will render math notation using the configuration indicated.
+As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will render math notation using the configuration indicated.
