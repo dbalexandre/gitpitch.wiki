@@ -29,7 +29,7 @@ And finally, here is an example that demonstrates how to embed an arbitrary MP4 
 ```
 A video embedded in this way will appear inline, optionally surrounded by additional markdown content on the slide.
 
-> NOTE: GitHub is not intended to be used as a CDN so embedding videos found at a relative URL within a GitHub repo is strongly discouraged. See the [Asset Management](Asset-Management) page for some alternatives. 
+> NOTE: GitHub, GitLab and Bitbucket are not intended to be used as CDNs so embedding videos found at a relative URL within a Git repo is strongly discouraged. See the [Asset Management](Asset-Management) page for some alternatives. 
 
 <a name="background" />
 #### Slide Background Videos
@@ -45,7 +45,7 @@ Here is an example that demonstrates how to embed an MP$ video as a slide backgr
 ```
 A video embedded in this way will appear to fill the entire slide. Typically such usage does not encourage additional markdown content on the slide.
 
-> NOTE: GitHub is not intended to be used as a CDN so embedding background videos found at a relative URL within a GitHub repo is strongly discouraged. See the [Asset Management](Asset-Management) page for some alternatives.
+> NOTE: GitHub, GitLab and Bitbucket are not intended to be used as CDNs so embedding background videos found at a relative URL within a Git repo is strongly discouraged. See the [Asset Management](Asset-Management) page for some alternatives.
 
 
 
