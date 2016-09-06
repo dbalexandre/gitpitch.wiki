@@ -8,4 +8,4 @@ By default, this vertical alignment setting is enabled, so content is centered o
 vertical-center : false
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your GitHub repo with this property disabled, your slideshow will render content aligned to the top of each slide.
+As soon as the **PITCHME.yaml** is pushed to your Git repo with this property disabled, your slideshow will render content aligned to the top of each slide.
