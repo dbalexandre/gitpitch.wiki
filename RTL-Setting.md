@@ -8,4 +8,4 @@ By default, your slideshow presentation will navigate between slides from Left-T
 rtl : true
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your GitHub repo your slideshow will be enabled for RTL navigation.
+As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be enabled for RTL navigation.
