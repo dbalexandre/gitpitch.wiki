@@ -16,4 +16,4 @@ Note, double-barrel style names such as `Mono Blue` must be hyphenated, as follo
 highlight : mono-blue
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your GitHub repo your slideshow will render Markdown code blocks using the style indicated.
+As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will render Markdown code blocks using the style indicated.
