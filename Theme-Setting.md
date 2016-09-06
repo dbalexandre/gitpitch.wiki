@@ -16,6 +16,6 @@ For example, to assign the `moon` theme as the fixed `Theme Setting` for your sl
 theme : moon
 ```
 
-As soon as the **PITCHME.yaml** is pushed to your GitHub repo your slideshow will be rendered using the `moon` theme.
+As soon as the **PITCHME.yaml** is pushed to your Git repo your slideshow will be rendered using the `moon` theme.
 
 > If a `Theme Setting` has been specified in **PITCHME.yaml**, the theme switcher on the slideshow presentation webpage can no longer be used to override this setting.
