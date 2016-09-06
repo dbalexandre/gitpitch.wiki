@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-GitPitch is designed to help GitHub developers get the word out about their GitHub projects using online, interactive slideshow presentations powered by **PITCHME.md** markdown files.
+GitPitch is designed to help GitHub - GitLab - BitBucket developers get the word out about their projects using online, interactive slideshow presentations powered by **PITCHME.md** markdown files.
 
 Here are some sample GitPitch about the GitPitch service itself to help get you started:
 
