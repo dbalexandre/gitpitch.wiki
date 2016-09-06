@@ -34,13 +34,13 @@ If this is the first time you have built the GitPitch server this could take a f
 http://localhost:9000/gitpitch/kitchen-sink
 ```
 
-You can open any the GitPitch slideshow presentation for any GitHub project through your local server using the following URL pattern in your browser:
+You can open any the GitPitch slideshow presentation for any GitHub, GitLab or Bitbucket project through your local server using the following URL pattern in your browser:
 
 ```
 http://localhost:9000/user/repo/branch
 ```
 
-Where `user`, `repo`, and `branch` correspond to a valid GitHub repository. If `branch` is not specified, the server defaults to looking in the `master` branch for the `repo` indicated to find the `PITCHME.md` and `PITCHME.yaml` files.
+Where `user`, `repo`, and `branch` correspond to a valid Git repository. If `branch` is not specified, the server defaults to looking in the `master` branch for the `repo` indicated to find the `PITCHME.md` and `PITCHME.yaml` files.
 
 ### Build Production Bundle
 
