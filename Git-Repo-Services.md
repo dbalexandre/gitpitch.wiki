@@ -65,4 +65,4 @@ Please note the following:
 
 1. You can use custom configuration for these **GRS** services if you want to direct your own GitPitch server instance to communicate with **GRS** hosted at custom URLs, for example, with a private GitLab server. 
 
-1. The configuration snippet above indicates **GitHub** as the default **GRS* service on [gitpitch.com](https://gitpitch.com). If you launch your own GitPitch server instance you can set your own default **GRS** as appropriate.
+1. The configuration snippet above indicates **GitHub** as the default **GRS** service on [gitpitch.com](https://gitpitch.com). If you launch your own GitPitch server instance you can set your own default **GRS** as appropriate.
