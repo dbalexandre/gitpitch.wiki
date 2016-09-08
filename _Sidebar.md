@@ -4,7 +4,6 @@
 * [Getting Started](https://github.com/gitpitch/gitpitch/wiki/Getting-Started)
 * [How It Works](https://github.com/gitpitch/gitpitch/wiki/How-It-Works)
 * [How It Works With Branches](https://github.com/gitpitch/gitpitch/wiki/How-It-Works-With-Branches)
-* [GitHub - GitLab - Bitbucket](https://github.com/gitpitch/gitpitch/wiki/Git-Repo-Services)
 
 ---
 
@@ -75,3 +74,4 @@
 * [GitPitch Caching](https://github.com/gitpitch/gitpitch/wiki/GitPitch-Caching)
 * [Privacy Policy](https://github.com/gitpitch/gitpitch/wiki/Privacy-Policy)
 * [Server Build Instructions](https://github.com/gitpitch/gitpitch/wiki/Server-Build-Instructions)
+* [GitHub - GitLab - Bitbucket](https://github.com/gitpitch/gitpitch/wiki/Git-Repo-Services)
