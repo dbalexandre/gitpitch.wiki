@@ -6,7 +6,15 @@ By default, the GitPitch server hosted on [gitpitch.com](https://gitpitch.com) i
 - [GitLab.com](https://gitlab.com)
 - [Bitbucket.org](https://bitbucket.org)
 
-The `conf/application.conf` file is used to configure key meta-data identifying each active Git repository service. The default configuration on [gitpitch.com](https://gitpitch.com) looks as follows:
+To switch between these **GRS** services on GitPitch simply use the built-in switching menu found in the bottom-left corner of every slideshow presentation page:
+
+[[images/gp-grs-switching.png]]
+
+As soon as you make a **GRS** selection in this menu your GitPitch slideshow presentation page will automatically start communicating with the chosen **GRS**.
+
+#### Git Repository Service Configuration 
+
+The `conf/application.conf` file is used to configure key meta-data identifying each active Git repository service on a GitPitch server. The default configuration on [gitpitch.com](https://gitpitch.com) looks as follows:
 
 ```
 gitpitch {
