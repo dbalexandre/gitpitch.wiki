@@ -14,7 +14,7 @@ As soon as you make a **GRS** selection in this menu your GitPitch slideshow pre
 
 #### Git Repository Service Configuration 
 
-The `conf/application.conf` file is used to configure key meta-data identifying each active Git repository service on a GitPitch server. The default configuration on [gitpitch.com](https://gitpitch.com) looks as follows:
+If you host your own GitPitch server you can customize the *GRS* configuration to suit your particular needs. The `conf/application.conf` file is used to configure key meta-data identifying each active Git repository service on a GitPitch server. The default configuration on [gitpitch.com](https://gitpitch.com) looks as follows:
 
 ```
 gitpitch {
@@ -64,5 +64,7 @@ Please note the following:
 1. The `apitoken` for each **GRS** property is commented out in the configuration snippet above. If you launch your own GitPitch server instance make sure you add your private authentication tokens for each **GRS** as appropriate.
 
 1. You can use custom configuration for these **GRS** services if you want to direct your own GitPitch server instance to communicate with **GRS** hosted at custom URLs, for example, with a private GitLab server. 
+
+1. Your custom configuration must specify at least one **GRS** service. 
 
 1. The configuration snippet above indicates **GitHub** as the default **GRS** service on [gitpitch.com](https://gitpitch.com). If you launch your own GitPitch server instance you can set your own default **GRS** as appropriate.
