@@ -1,6 +1,6 @@
 [[images/gp-banner.jpg]]
 
-By default, the GitPitch server hosted on [gitpitch.com](https://gitpitch.com) is configured to communicate with the following **GRS** (Git Repository Services):
+By default, the GitPitch server hosted on [GitPitch.com](https://gitpitch.com) is configured to communicate with the following **GRS** (Git Repository Services):
 
 - [GitHub.com](https://github.com)
 - [GitLab.com](https://gitlab.com)
