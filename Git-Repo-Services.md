@@ -14,7 +14,7 @@ As soon as you make a **GRS** selection in this menu your GitPitch slideshow pre
 
 #### Git Repository Service Configuration 
 
-If you host your own GitPitch server you can customize the *GRS* configuration to suit your particular needs. The `conf/application.conf` file is used to configure key meta-data identifying each active Git repository service on a GitPitch server. The default configuration on [gitpitch.com](https://gitpitch.com) looks as follows:
+If you host your own GitPitch server you can customize the *GRS* configuration to suit your particular needs. The `conf/application.conf` file is used to configure key meta-data identifying each active Git repository service on a GitPitch server. The default configuration on [GitPitch.com](https://gitpitch.com) looks as follows:
 
 ```
 gitpitch {
